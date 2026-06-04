@@ -1,0 +1,53 @@
+{
+  "compilerOptions": {
+    // "target": "es5",
+    "target": "esnext",
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    "incremental": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "paths": {
+      "@/*": [
+        "./*"
+      ]
+    },
+    "typeRoots": [
+      "./node_modules/@types",
+      "./src/types"
+    ]
+  },
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    "**/*.d.ts",
+    ".next/types/**/*.ts",
+    "app/auth/login/page.jsx",
+    "lib/utils.ts",
+    ".next/dev/types/**/*.ts",
+    "store/hr/job-slice.js",
+    "app/careers/page.jsx",
+    "components/HR/Recruitment/Recruitment.jsx",
+    "app/hr/recruitment/view-candidates/[jobId]/page.jsx"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}
