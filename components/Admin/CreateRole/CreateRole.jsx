@@ -22,7 +22,7 @@ export default function CreateRole({
   defaultRole,
   isEdit = false,
   editData = null,
-  onSuccess
+  onSuccess = () => {}
 }) {
   const dispatch = useDispatch()
   const { toast } = useToast()

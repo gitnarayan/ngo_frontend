@@ -7,7 +7,7 @@ export default function Training() {
     { title: "Leadership Skills", trainer: "Mike Ross", date: "15 June", status: "Upcoming" },
   ];
 
-  const getColor = (status) => {
+  const getColor = (status: string) => {
     if (status === "Completed") return "green";
     if (status === "Ongoing") return "orange";
     return "blue";
@@ -44,13 +44,13 @@ export default function Training() {
   );
 }
 
-const th = {
+const th: React.CSSProperties = {
   border: "1px solid #ddd",
   padding: "10px",
   textAlign: "left",
 };
 
-const td = {
+const td: React.CSSProperties = {
   border: "1px solid #ddd",
   padding: "10px",
 };

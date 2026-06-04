@@ -6,7 +6,6 @@ export default function Page() {
       defaultRole="employee"
       isEdit={false}
       editData={null}
-      onSuccess={() => {}}
     />
   );
 }

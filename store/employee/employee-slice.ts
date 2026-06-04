@@ -32,7 +32,7 @@ const EmployeeSlice = createSlice({
 				state.dalyTask.error = null;
 				state.dalyTask.data = action.payload;
 			})
-			.addCase(getDalyTask.rejected, (state, action) => {
+			.addCase(getDalyTask.rejected, (state, action: any) => {
 				state.dalyTask.isLoading = false;
 				state.dalyTask.error = action.payload;
 			})

@@ -97,7 +97,7 @@ export const cancelResidualTask = createAsyncThunk<
 		);
 
 		if (response.status === 200) {
-			thunkAPI.dispatch(getAssignTask(""));
+			thunkAPI.dispatch(getAssignTask());
 			thunkAPI.dispatch(getDalyTask());
 		}
 

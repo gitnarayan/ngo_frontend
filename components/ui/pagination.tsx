@@ -4,7 +4,7 @@ import { ChevronLeft, ChevronRight, MoreHorizontal } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { ButtonProps, buttonVariants } from "@/components/ui/button";
 
-type InternalProps = React.ComponentProps<typeof Pagination>;
+type InternalProps = React.ComponentPropsWithoutRef<"nav">;
 
 const Pagination = ({ className, ...props }: InternalProps) => (
 

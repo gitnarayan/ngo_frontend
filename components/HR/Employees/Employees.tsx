@@ -271,7 +271,7 @@ export default function Employees() {
   defaultRole=""
   onSuccess={() => {
     setEditUserId(null);
-    dispatch(getUsers(filter));
+    dispatch(getUsers(filter as any));
   }}
 />
               ) : (

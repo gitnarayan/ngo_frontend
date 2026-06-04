@@ -7,7 +7,7 @@ export default function LeavesPage() {
     { name: "Rahul Verma", type: "Annual Leave", days: 5, status: "Rejected" },
   ];
 
-  const getColor = (status) => {
+  const getColor = (status: string) => {
     if (status === "Approved") return "green";
     if (status === "Rejected") return "red";
     return "orange";
@@ -52,13 +52,13 @@ export default function LeavesPage() {
   );
 }
 
-const th = {
+const th: React.CSSProperties = {
   border: "1px solid #ddd",
   padding: "10px",
   textAlign: "left",
 };
 
-const td = {
+const td: React.CSSProperties = {
   border: "1px solid #ddd",
   padding: "10px",
 };

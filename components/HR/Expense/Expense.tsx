@@ -7,7 +7,7 @@ export default function Expense() {
     { title: "Laptop Purchase", category: "Assets", amount: 55000, status: "Rejected" },
   ];
 
-  const getColor = (status) => {
+  const getColor = (status: string) => {
     if (status === "Approved") return "green";
     if (status === "Pending") return "orange";
     return "red";
@@ -44,13 +44,13 @@ export default function Expense() {
   );
 }
 
-const th = {
+const th: React.CSSProperties = {
   border: "1px solid #ddd",
   padding: "10px",
   textAlign: "left",
 };
 
-const td = {
+const td: React.CSSProperties = {
   border: "1px solid #ddd",
   padding: "10px",
 };
